@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0a0a;
+    color: #00ff41;
+    font-family: 'Courier New', 'Fira Code', monospace;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#terminal-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#terminal {
+    flex: 1;
+    padding: 20px;
+}
+
+#status-bar {
+    height: 30px;
+    background: #1a1a1a;
+    border-top: 2px solid #00ff41;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.xterm {
+    font-feature-settings: "liga" 0, "calt" 0;
+}
+
+.sheep { color: #ff6b9d !important; font-weight: bold; }
+.agent-active { color: #00d4ff !important; }
+.error { color: #ff4444 !important; }
+.success { color: #44ff44 !important; }

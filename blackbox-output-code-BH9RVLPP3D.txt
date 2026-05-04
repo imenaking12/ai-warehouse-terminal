@@ -1,0 +1,13 @@
+# 🐑 AI Warehouse Terminal
+
+Terminal-style multi-AI agent dashboard. FREE APIs only!
+
+## 🚀 GitHub Pages Deploy (2 minutes)
+
+1. Fork/Upload all files to GitHub repo
+2. Settings → Pages → Source: "main" branch
+3. Live: `https://yourusername.github.io/ai-warehouse-terminal`
+
+## 🔑 FREE API Setup
+
+**Gemini (Recommended):**
