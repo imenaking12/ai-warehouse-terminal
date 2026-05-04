@@ -1,0 +1,2 @@
+# ai-warehouse-terminal
+scx 
